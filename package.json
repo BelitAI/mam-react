@@ -1,0 +1,28 @@
+{
+  "name": "mam-react",
+  "version": "1.0.0",
+  "description": "Proyecto individual de JavaScript del bootcamp Full Stack con IA.",
+  
+  "scripts": {
+  "dev": "vite"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BelitAI/mam-react.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BelitAI/mam-react/issues"
+  },
+  "homepage": "https://github.com/BelitAI/mam-react#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
