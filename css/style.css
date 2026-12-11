@@ -1,0 +1,119 @@
+/* Guía de estilo */
+
+:root {
+
+    /* Colores principales */
+
+    --color-fondo: #000000;
+    --color-superficie: #1A1A1A;
+    --color-texto: #F5F5F5;
+
+    /* COLORES DE ACENTO */
+
+    --color-acento: #E8FF00;
+    --color-magenta: #FF007F;
+
+    /* COLORES SECUNDARIOS */
+
+    --color-gris: #909090;
+
+}
+
+/* Estilos generales */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-padding-top: 180px;
+}
+
+/* Cabecera y navegación */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-superficie);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    border-bottom: 1px solid var(--color-superficie);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: var(--color-acento);
+}
+
+
+/* Contenido de las galerías */
+
+main>section:not(.hero) {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+main>section:not(.hero)>h2 {
+    margin: 0 0 32px;
+    font-size: clamp(28px, 4vw, 48px);
+}
+
+/* Pantallas grandes */
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 48px;
+    }
+
+    html {
+        scroll-padding-top: 180px;
+    }
+
+}
+
+.logo {
+    display: block;
+    width: 60px;
+    height: auto;
+}
+
+/* Ajusta el lienzo del estudio al ancho disponible */
+#lienzo-estudio canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
