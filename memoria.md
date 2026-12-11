@@ -28,11 +28,16 @@ He convertido la galería de «Mi colección» en un componente React. Leo los f
 
 ### Estudio creativo
 
-He reutilizado los componentes de cabecera y pie de página de React en `estudio.html`. He mantenido los controles y el lienzo del proyecto original, que todavía funcionan con `js/estudio.js` y p5.js. Comprobé que la página y las figuras se muestran en el navegador.
+He convertido el contenido y los cuatro botones de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo originales. He adaptado js/estudio.js para que React inicie p5.js al montar el componente y retire el lienzo al desmontarlo. Los botones utilizan onClick. He probado añadir círculos y cuadrados, cambiar el color de las figuras siguientes y limpiar el lienzo. Por ahora, la composición no se guarda.
 
 ## Próximos pasos
 
-- Adaptar los controles y el lienzo de Estudio creativo a React conservando el dibujo con p5.js.
+- Revisar las cuatro páginas y actualizar el README con las instrucciones de Vite.
+
+## Ideas futuras
+
+- Permitir descargar las composiciones y guardarlas en una galería personal.
+- Incorporar cuentas de usuario para conservar y publicar las galerías.
 
 ## Fuentes y recursos
 

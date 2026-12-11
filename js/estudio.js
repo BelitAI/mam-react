@@ -1,34 +1,39 @@
-function setup() {
-    const lienzo = createCanvas(1350, 650);
-    lienzo.parent("lienzo-estudio");
-    background(30);
-    let colorCirculo = color(232, 255, 0);
+// React llama a esta función cuando ya existe el contenedor del lienzo.
+export function crearEstudioMAM(contenedor) {
+    let colorForma
 
-    const botonAgregar = document.getElementById("agregar-circulo");
+    const p = new window.p5((sketch) => {
+        sketch.setup = () => {
+            const lienzo = sketch.createCanvas(1350, 650)
+            lienzo.parent(contenedor)
+            sketch.background(30)
+            colorForma = sketch.color(232, 255, 0)
+        }
+    })
 
-    botonAgregar.addEventListener("click", function () {
-        fill(colorCirculo);
-        noStroke();
-        circle(random(width), random(height), 60);
-    });
+    return {
+        agregarCirculo() {
+            p.fill(colorForma)
+            p.noStroke()
+            p.circle(p.random(p.width), p.random(p.height), 60)
+        },
 
-    const botonCuadrado = document.getElementById("agregar-cuadrado");
+        agregarCuadrado() {
+            p.fill(colorForma)
+            p.noStroke()
+            p.square(p.random(p.width - 60), p.random(p.height - 60), 60)
+        },
 
-    botonCuadrado.addEventListener("click", function () {
-        fill(colorCirculo);
-        noStroke();
-        square(random(width - 60), random(height - 60), 60);
-    });
+        cambiarColores() {
+            colorForma = p.color(p.random(255), p.random(255), p.random(255))
+        },
 
-    const botonLimpiar = document.getElementById("limpiar");
+        limpiar() {
+            p.background(30)
+        },
 
-    botonLimpiar.addEventListener("click", function () {
-        background(30);
-    });
-
-    const botonColores = document.getElementById("cambiar-colores");
-
-    botonColores.addEventListener("click", function () {
-        colorCirculo = color(random(255), random(255), random(255));
-    });
+        destruir() {
+            p.remove()
+        }
+    }
 }
