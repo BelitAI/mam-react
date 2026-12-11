@@ -10,7 +10,7 @@ export default function Cabecera() {
             </a>
 
             <nav>
-                <a href="#inicio">Inicio</a>
+                <a href="./index.html#inicio">Inicio</a>
                 <a href="./explorar.html">Explorar</a>
                 <a href="./favorites.html">Mi colección</a>
                 <a href="./estudio.html">Estudio creativo</a>
