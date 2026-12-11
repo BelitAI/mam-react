@@ -1,12 +1,19 @@
 import { useState } from 'react'
 import { isInFavorites, toggleFavorite } from '../../js/localStorage.js'
 
-export default function TarjetaObra({ obra }) {
+export default function TarjetaObra({ obra, alCambiarFavorito }) {
     // Consulto si esta obra ya estaba guardada para mostrar el corazón correcto.
     const [esFavorito, setEsFavorito] = useState(() => isInFavorites(obra))
     // Reutilizo la función original para guardar o quitar la obra y actualizo el icono.
+
     function cambiarFavorito() {
-        setEsFavorito(toggleFavorite(obra))
+        const nuevoEstado = toggleFavorite(obra)
+        setEsFavorito(nuevoEstado)
+
+        // Aviso a la página cuando cambia un favorito para que actualice su lista.
+        if (alCambiarFavorito) {
+            alCambiarFavorito(obra, nuevoEstado)
+        }
     }
 
     return (

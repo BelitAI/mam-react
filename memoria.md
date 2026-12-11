@@ -24,11 +24,11 @@ He reutilizado la cabecera y el pie de página de React en Explorar. El componen
 
 ### Mi colección
 
-He reutilizado los componentes de cabecera y pie de página de React en `favorites.html`. La galería todavía utiliza `js/favoritos.js` y conserva los favoritos guardados en `localStorage`. He comprobado que se muestran las obras guardadas y que desaparecen de la colección al quitarles el favorito.
+He convertido la galería de «Mi colección» en un componente React. Leo los favoritos con la función original de localStorage y los muestro mediante Galeria y TarjetaObra. Al quitar un favorito, su tarjeta desaparece; si la colección queda vacía, aparece un mensaje. He comprobado que los cambios también se reflejan al volver a Explorar.
 
 ## Próximos pasos
 
-- Convertir la galería de «Mi colección» a React conservando los favoritos ya guardados en `localStorage`.
+- Adaptar Estudio creativo a React conservando su funcionamiento original.
 
 ## Fuentes y recursos
 
