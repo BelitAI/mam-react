@@ -1,6 +1,6 @@
 # MAM — Museo de Arte Mutable
 
-Proyecto individual de JavaScript del bootcamp Full Stack con IA.
+Adaptación a React de mi proyecto individual de JavaScript del bootcamp Full Stack con IA.
 
 ## Descripción
 
@@ -13,13 +13,13 @@ para crear composiciones sencillas con círculos, cuadrados y colores.
 
 ## Tecnologías utilizadas
 
-- HTML.
-- CSS.
-- JavaScript.
-- p5.js.
-- API GraphQL de Art Blocks.
-- localStorage para guardar los favoritos.
-- Git y GitHub para el control de versiones.
+- HTML, CSS y JavaScript.
+- React: componentes funcionales y hooks.
+- Vite: servidor de desarrollo.
+- p5.js: animación de la portada y lienzo del estudio.
+- API GraphQL de Art Blocks: consulta de obras.
+- localStorage: favoritos guardados en el navegador.
+- Git y GitHub: control de versiones.
 
 ## Qué se puede hacer
 
@@ -35,16 +35,14 @@ para crear composiciones sencillas con círculos, cuadrados y colores.
 Mientras se consulta la API aparece una animación de carga.
 Si la consulta falla, se muestra un mensaje de error.
 
-## Cómo abrir el proyecto
+## Cómo ejecutar el proyecto
 
-1. Descarga o clona el repositorio.
-2. Abre la carpeta MAM en Visual Studio Code.
-3. Instala la extensión Live Server si no la tienes.
-4. Haz clic derecho sobre `index.html` y selecciona
-   «Open with Live Server».
+1. Clona o descarga el repositorio y abre su carpeta.
+2. Instala las dependencias con `npm install`.
+3. Inicia el servidor de desarrollo con `npm run dev`.
+4. Abre en el navegador la dirección que aparece en la terminal.
 
-Se necesita conexión a internet para consultar Art Blocks,
-cargar las imágenes y utilizar p5.js.
+Se necesita Node.js y conexión a internet para consultar Art Blocks, cargar las imágenes y utilizar p5.js.
 
 ## Cómo utilizarlo
 
@@ -76,18 +74,16 @@ La composición no se guarda y se pierde al recargar la página.
 
 ## Organización del proyecto
 
-- `index.html`: portada.
-- `explorar.html`: buscador y catálogo.
-- `favorites.html`: obras favoritas.
-- `estudio.html`: estudio creativo.
-- `css/`: estilos generales, portada, galería y animación de carga.
-- `js/`: consultas, eventos, tarjetas, favoritos y composiciones de p5.js.
-- `clases/Obra.js`: representa una obra y permite obtener su descripción.
-- `clases/Coleccion.js`: contiene obras y permite añadirlas,
-  eliminarlas y comprobar si están guardadas.
-- `assets/img/`: imágenes, logo e iconos.
+- `index.html`, `explorar.html`, `favorites.html` y `estudio.html`: páginas de entrada.
+- `src/`: puntos de entrada y componentes de React para las cuatro páginas.
+- `css/`: estilos conservados del MAM original.
+- `js/`: consulta a la API, favoritos en localStorage y código de p5.js.
+- `clases/`: clases `Obra` y `Coleccion` utilizadas por la API y los favoritos.
+- `assets/`: imágenes, logo e iconos originales.
+- `package.json` y `vite.config.js`: dependencias y configuración para ejecutar React con Vite.
+- `memoria.md`: explicación de la adaptación realizada por etapas.
 
-Coleccion utiliza composición porque contiene objetos Obra.
+`Coleccion` utiliza composición porque contiene objetos `Obra`.
 
 ## Limitaciones y mejoras pendientes
 

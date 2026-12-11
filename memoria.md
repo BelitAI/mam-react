@@ -30,14 +30,24 @@ He convertido la galería de «Mi colección» en un componente React. Leo los f
 
 He convertido el contenido y los cuatro botones de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo originales. He adaptado js/estudio.js para que React inicie p5.js al montar el componente y retire el lienzo al desmontarlo. Los botones utilizan onClick. He probado añadir círculos y cuadrados, cambiar el color de las figuras siguientes y limpiar el lienzo. Por ahora, la composición no se guarda.
 
+### Documentación
+
+He actualizado el README para explicar que esta versión adapta el MAM original a React. He sustituido las instrucciones de Live Server por `npm install` y `npm run dev`, y he actualizado las tecnologías y la organización de archivos. Mantengo las instrucciones de uso de las cuatro páginas.
+
 ## Próximos pasos
 
-- Revisar las cuatro páginas y actualizar el README con las instrucciones de Vite.
+- Revisar juntas la navegación y las funciones de las cuatro páginas.
+- Ampliar el Estudio creativo para poder descargar las composiciones.
 
 ## Ideas futuras
 
-- Permitir descargar las composiciones y guardarlas en una galería personal.
-- Incorporar cuentas de usuario para conservar y publicar las galerías.
+- Guardar composiciones en una galería personal y permitir publicar las elegidas en el museo, junto a las obras consultadas mediante la API.
+- Crear cuentas de usuario para identificar a los autores y conservar sus obras.
+- Ampliar el Estudio creativo con herramientas de arte generativo: controles visuales más completos, creación mediante programación con p5.js y opciones de creación asistida por IA.
+- Mostrar sugerencias de artistas al escribir las primeras letras y estudiar la búsqueda por título de obra.
+- Mejorar el diseño de los botones de paginación y del pie de página.
+- Añadir un modo claro y oscuro y un control para aumentar el tamaño del texto.
+- Crear un chatbot de ayuda para orientar a quienes visiten el museo.
 
 ## Fuentes y recursos
 
