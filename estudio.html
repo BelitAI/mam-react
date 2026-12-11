@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 
-<script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js" defer></script>
-<script src="./js/estudio.js" defer></script>
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,21 +9,14 @@
     <link rel="icon" type="image/png" href="./assets/img/logo_favicon.png">
 
     <link rel="stylesheet" href="./css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js" defer></script>
+    <script src="./js/estudio.js" defer></script>
+
 </head>
 
 <body>
-    <header>
-        <a href="./index.html">
-            <img class="logo" src="./assets/img/logo_favicon.png" alt="MAM — Museo de Arte Mutable">
-        </a>
-
-        <nav>
-            <a href="./index.html#inicio">Inicio</a>
-            <a href="./explorar.html">Explorar</a>
-            <a href="./favorites.html">Mi colección</a>
-            <a href="./estudio.html">Estudio creativo</a>
-        </nav>
-    </header>
+    <header id="cabecera-react"></header>
 
     <main>
         <section>
@@ -42,9 +32,8 @@
         </section>
     </main>
 
-    <footer>
-        <p>® MAM — Museo de Arte Mutable · 2026</p>
-    </footer>
+    <footer id="pie-pagina"></footer>
+    <script type="module" src="./src/EntradaEstudio.jsx"></script>
 </body>
 
 </html>

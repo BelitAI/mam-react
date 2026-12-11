@@ -26,9 +26,13 @@ He reutilizado la cabecera y el pie de página de React en Explorar. El componen
 
 He convertido la galería de «Mi colección» en un componente React. Leo los favoritos con la función original de localStorage y los muestro mediante Galeria y TarjetaObra. Al quitar un favorito, su tarjeta desaparece; si la colección queda vacía, aparece un mensaje. He comprobado que los cambios también se reflejan al volver a Explorar.
 
+### Estudio creativo
+
+He reutilizado los componentes de cabecera y pie de página de React en `estudio.html`. He mantenido los controles y el lienzo del proyecto original, que todavía funcionan con `js/estudio.js` y p5.js. Comprobé que la página y las figuras se muestran en el navegador.
+
 ## Próximos pasos
 
-- Adaptar Estudio creativo a React conservando su funcionamiento original.
+- Adaptar los controles y el lienzo de Estudio creativo a React conservando el dibujo con p5.js.
 
 ## Fuentes y recursos
 
