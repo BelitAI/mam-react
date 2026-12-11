@@ -20,12 +20,11 @@ He adaptado la página de inicio del MAM original a componentes funcionales de R
 
 ### Página Explorar
 
-He reutilizado los componentes de React de cabecera y pie de página en `explorar.html`. También he convertido las tarjetas en los componentes `Galeria` y `TarjetaObra`. El JavaScript original sigue obteniendo las obras y controlando los filtros y la paginación; ahora pasa los resultados a React para mostrarlos. El botón de favoritos reutiliza las funciones originales de `localStorage`, mientras `useState` actualiza el corazón.
+He reutilizado la cabecera y el pie de página de React en Explorar. El componente Explorar obtiene las obras mediante la API original y controla la búsqueda, la carga y la paginación con useState y useEffect. Filtros recoge los criterios de búsqueda, Galeria muestra las obras mediante componentes TarjetaObra, y los favoritos siguen utilizando el localStorage del proyecto original. He comprobado en el navegador la carga de obras, la búsqueda, la paginación y el botón de favoritos.
 
 ## Próximos pasos
 
-- Pasar la carga de obras, los filtros y la paginación de Explorar a React.
-- Adaptar «Mi colección» y guardar las obras elegidas en `localStorage`.
+- Adaptar «Mi colección» a React conservando los favoritos ya guardados en localStorage.
 
 ## Fuentes y recursos
 
