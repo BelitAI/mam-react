@@ -51,4 +51,11 @@ He actualizado el README para explicar que esta versión adapta el MAM original 
 
 ## Fuentes y recursos
 
-Anotaré aquí los enlaces que consulte o utilice, indicando para qué me sirvió cada uno.
+- [React: createRoot](https://es.react.dev/reference/react-dom/client/createRoot): montar componentes en las páginas HTML originales.
+- [React: useState](https://es.react.dev/reference/react/useState): gestionar búsqueda, paginación y favoritos.
+- [React: useEffect](https://es.react.dev/reference/react/useEffect): cargar obras e iniciar y retirar las animaciones de p5.js.
+- [React: useRef](https://es.react.dev/reference/react/useRef): conservar la instancia del Estudio creativo entre interacciones.
+- [React: renderizado de listas](https://es.react.dev/learn/rendering-lists): mostrar las tarjetas de obras desde un array.
+- [React: responder a eventos](https://es.react.dev/learn/responding-to-events): conectar formularios y botones mediante onClick y onSubmit.
+- [Vite: introducción](https://es.vite.dev/guide/): ejecutar el proyecto durante el desarrollo.
+- [p5.js: modo instancia](https://p5js.org/reference/p5/p5/): integrar los lienzos con los componentes React.
