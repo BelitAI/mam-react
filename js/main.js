@@ -1,5 +1,5 @@
 import { obtenerObras } from "./api.js";
-import { mostrarObra } from "./obras.js";
+import { renderizarGaleria } from '../src/renderGaleria.jsx'
 
 let pagina = 1;
 const cantidad = 12;
@@ -40,15 +40,7 @@ async function cargarPagina(pagina, cantidad) {
     document.getElementById("numero-pagina").textContent =
         `Página ${pagina} de ${totalPaginas}`;
 
-    const galeria = document.getElementById("galeria");
-    galeria.innerHTML = "";
-
-
-    console.log("1", obras.length);
-
-    obras.forEach(function (obra) {
-        mostrarObra(obra);
-    });
+    renderizarGaleria(obras);
 
     botonAnterior.disabled = pagina === 1;
     botonSiguiente.disabled = pagina >= totalPaginas;
