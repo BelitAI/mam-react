@@ -152,5 +152,5 @@ const sketchMAM = (p) => {
         }
     };
 };
-// Inicio el sketch dentro de p5.js.
-new p5(sketchMAM);
+// React llama a esta función cuando monta ArteGenerativo.
+window.iniciarSketchMAM = () => new window.p5(sketchMAM);
