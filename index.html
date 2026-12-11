@@ -21,68 +21,13 @@
 
 <body>
 
-    <header>
-        <a href="./index.html">
-            <img class="logo" src="./assets/img/logo_favicon.png" alt="MAN - Museo de Arte Mutable">
-        </a>
+    <header id="cabecera-react"></header>
 
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="./explorar.html">Explorar</a>
-            <a href="./favorites.html">Mi colección</a>
-            <a href="./estudio.html">Estudio creativo</a>
-        </nav>
-    </header>
+    <main id="inicio-react"></main>
 
-    <main>
-        <!-- PORTADA DEL MUSEO -->
+    <footer id="pie-pagina"></footer>
 
-        <section id="inicio" class="hero">
-
-            <div class="hero-contenido">
-
-                <p class="hero-etiqueta">Museo experimental de arte generativo</p>
-
-                <!-- Composición visual de la portada -->
-                <div class="portada-visual">
-
-                    <!-- Animación MAM realizada con p5.js -->
-                    <div id="arte-generativo" class="hero-arte"></div>
-
-                    <!-- Obra generativa de Art Blocks -->
-                    <div class="obra-portada">
-                        <iframe
-                            src="https://generator.artblocks.io/1/0x99a9b7c1116f9ceeb1652de04d5969cce509b069/424000000"
-                            title="Obra generativa de Art Blocks" loading="lazy">
-                        </iframe>
-                    </div>
-
-                </div>
-
-
-                <h3 class="hero-subtitulo">
-                    MUSEO DE ARTE<br>
-                    MUTABLE
-                </h3>
-
-                <p class="hero-frase">
-                    El arte no se contempla.<br>
-                    Se transforma.
-                </p>
-
-                <a href="explorar.html" class="hero-boton">
-                    EXPLORAR EL MUSEO
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>® MAM — Museo de Arte Mutable · 2026</p>
-    </footer>
+    <script type="module" src="./src/main.jsx"></script>
 
 </body>
 
