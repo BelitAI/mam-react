@@ -32,6 +32,10 @@ export function crearEstudioMAM(contenedor) {
             p.background(30)
         },
 
+        descargar() {
+            p.saveCanvas('mam-composicion', 'png')
+        },
+
         destruir() {
             p.remove()
         }

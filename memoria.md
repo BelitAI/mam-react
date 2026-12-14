@@ -28,7 +28,7 @@ He convertido la galería de «Mi colección» en un componente React. Leo los f
 
 ### Estudio creativo
 
-He convertido el contenido y los cuatro botones de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo originales. He adaptado js/estudio.js para que React inicie p5.js al montar el componente y retire el lienzo al desmontarlo. Los botones utilizan onClick. He probado añadir círculos y cuadrados, cambiar el color de las figuras siguientes y limpiar el lienzo. Por ahora, la composición no se guarda.
+He convertido el contenido y los cuatro botones originales de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo. React inicia p5.js al montar el componente y retira el lienzo al desmontarlo. He probado los controles originales y añadido un quinto botón para descargar la composición como PNG. Comprobé que el archivo descargado contiene las figuras creadas. Todavía no se guarda en una galería personal.
 
 ### Documentación
 
@@ -37,7 +37,6 @@ He actualizado el README para explicar que esta versión adapta el MAM original 
 ## Próximos pasos
 
 - Revisar juntas la navegación y las funciones de las cuatro páginas.
-- Ampliar el Estudio creativo para poder descargar las composiciones.
 
 ## Ideas futuras
 
@@ -59,3 +58,4 @@ He actualizado el README para explicar que esta versión adapta el MAM original 
 - [React: responder a eventos](https://es.react.dev/learn/responding-to-events): conectar formularios y botones mediante onClick y onSubmit.
 - [Vite: introducción](https://es.vite.dev/guide/): ejecutar el proyecto durante el desarrollo.
 - [p5.js: modo instancia](https://p5js.org/reference/p5/p5/): integrar los lienzos con los componentes React.
+- [p5.js: saveCanvas](https://p5js.org/es/reference/p5/saveCanvas/): descargar el lienzo del Estudio creativo como PNG.
