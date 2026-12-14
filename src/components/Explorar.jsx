@@ -78,7 +78,7 @@ export default function Explorar() {
                     </div>
                 )}
 
-                <Galeria obras={obras} />
+                {!cargando && !error && <Galeria obras={obras} />}
                 {!cargando && !error && obras.length === 0 && (
                     <p>No se han encontrado obras para esta búsqueda.</p>
                 )}

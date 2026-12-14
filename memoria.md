@@ -50,6 +50,22 @@ He reunido las cuatro vistas en una sola entrada (`index.html`). `App` usa HashR
 
 Árbol de componentes: `App → Disposicion → Cabecera + Outlet + PiePagina`. En `Outlet` aparece `Inicio`, `Explorar`, `MiColeccion` o `EstudioCreativo`. `Explorar` contiene `Filtros` y `Galeria`; `Galeria` muestra las `TarjetaObra`.
 
+```mermaid
+graph TD
+    App --> Disposicion
+    Disposicion --> Cabecera
+    Disposicion --> Outlet
+    Disposicion --> PiePagina
+    Outlet --> Inicio
+    Outlet --> Explorar
+    Outlet --> MiColeccion
+    Outlet --> EstudioCreativo
+    Explorar --> Filtros
+    Explorar --> Galeria
+    MiColeccion --> Galeria
+    Galeria --> TarjetaObra
+```
+
 | URL | Vista | Datos que utiliza |
 | --- | --- | --- |
 | `/#/` | Inicio | Animación de p5.js y obra de portada |
