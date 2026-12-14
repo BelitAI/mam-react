@@ -37,6 +37,10 @@ He añadido el dibujo arrastrando el ratón sobre un lienzo blanco, con selecci�
 
 He actualizado el README para explicar que esta versión adapta el MAM original a React. He sustituido las instrucciones de Live Server por `npm install` y `npm run dev`, y he actualizado las tecnologías y la organización de archivos. Mantengo las instrucciones de uso de las cuatro páginas.
 
+### Compilación de las cuatro páginas
+
+He configurado Vite para incluir inicio, Explorar, Mi colección y Estudio creativo en la compilación. También he importado el logotipo y los corazones desde los componentes para que Vite encuentre sus imágenes al generar la versión final. La animación de la portada se carga como módulo por el mismo motivo. Ejecuté `npm run build` y comprobé con `npx vite preview` que las cuatro páginas funcionan, se ven las imágenes y puedo buscar, usar favoritos y dibujar.
+
 ## Próximos pasos
 
 - Revisar juntas la navegación y las funciones de las cuatro páginas.

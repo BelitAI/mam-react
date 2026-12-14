@@ -1,5 +1,7 @@
 import { useState } from 'react'
 import { isInFavorites, toggleFavorite } from '../../js/localStorage.js'
+import corazonFavorito from '../../assets/img/Heart_favo.png'
+import corazonVacio from '../../assets/img/Heart_nofavo.png'
 
 export default function TarjetaObra({ obra, alCambiarFavorito }) {
     // Consulto si esta obra ya estaba guardada para mostrar el corazón correcto.
@@ -33,7 +35,7 @@ export default function TarjetaObra({ obra, alCambiarFavorito }) {
                 aria-label={esFavorito ? 'Quitar de favoritos' : 'Añadir a favoritos'}
             >
                 <img
-                    src={esFavorito ? './assets/img/Heart_favo.png' : './assets/img/Heart_nofavo.png'}
+                    src={esFavorito ? corazonFavorito : corazonVacio}
                     alt=""
                 />
             </button>

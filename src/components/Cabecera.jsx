@@ -1,10 +1,11 @@
+import logoMAM from '../../assets/img/logo_favicon.png'
 export default function Cabecera() {
     return (
         <>
             <a href="./index.html">
                 <img
                     className="logo"
-                    src="./assets/img/logo_favicon.png"
+                    src={logoMAM}
                     alt="MAM — Museo de Arte Mutable"
                 />
             </a>

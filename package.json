@@ -2,10 +2,11 @@
   "name": "mam-react",
   "version": "1.0.0",
   "description": "Proyecto individual de JavaScript del bootcamp Full Stack con IA.",
-  
   "scripts": {
-  "dev": "vite"
-},
+    "dev": "vite",
+    "build": "vite build"
+  },
+  
   "repository": {
     "type": "git",
     "url": "git+https://github.com/BelitAI/mam-react.git"
