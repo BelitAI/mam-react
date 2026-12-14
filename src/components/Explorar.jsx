@@ -86,7 +86,6 @@ export default function Explorar() {
                 {!cargando && !error && obras.length > 0 && (
                     <div id="paginacion">
                         <button
-                            id="anterior"
                             type="button"
                             disabled={pagina === 1}
                             onClick={() => cambiarPagina(pagina - 1)}
@@ -94,12 +93,21 @@ export default function Explorar() {
                             Anterior
                         </button>
 
-                        <span id="numero-pagina">
-                            Página {pagina} de {totalPaginas}
-                        </span>
+                        <label htmlFor="elegir-pagina">Página</label>
+                        <select
+                            id="elegir-pagina"
+                            value={pagina}
+                            onChange={(evento) => cambiarPagina(Number(evento.target.value))}
+                        >
+                            {Array.from({ length: totalPaginas }, (_, indice) => (
+                                <option key={indice + 1} value={indice + 1}>
+                                    {indice + 1}
+                                </option>
+                            ))}
+                        </select>
+                        <span>de {totalPaginas}</span>
 
                         <button
-                            id="siguiente"
                             type="button"
                             disabled={pagina >= totalPaginas}
                             onClick={() => cambiarPagina(pagina + 1)}

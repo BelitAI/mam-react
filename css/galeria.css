@@ -47,7 +47,7 @@
 }
 
 /* Los dibujos son apaisados: conserva su proporción sin huecos cuadrados. */
-.galeria-creaciones .tarjeta-obra > img {
+.galeria-creaciones .tarjeta-obra>img {
     aspect-ratio: auto;
 }
 
@@ -144,5 +144,31 @@
     color: var(--color-gris);
     border: 1px solid var(--color-gris);
     opacity: 1;
+    cursor: not-allowed;
+}
+
+#paginacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 40px;
+    font-size: 18px;
+}
+
+#paginacion button,
+#paginacion select {
+    padding: 10px 16px;
+    border: 1px solid var(--color-acento);
+    background: var(--color-fondo);
+    color: var(--color-acento);
+    font: inherit;
+    cursor: pointer;
+}
+
+#paginacion button:disabled {
+    color: var(--color-gris);
+    border-color: var(--color-gris);
     cursor: not-allowed;
 }

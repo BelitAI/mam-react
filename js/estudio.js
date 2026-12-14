@@ -11,7 +11,7 @@ function crearCursorPincel(color) {
 }
 
 // React llama a esta función cuando ya existe el contenedor del lienzo.
-export function crearEstudioMAM(contenedor, alCambiar = () => {}) {
+export function crearEstudioMAM(contenedor, alCambiar = () => { }) {
     let colorForma
     let herramienta = 'circulo'
     let dibujando = false
@@ -71,6 +71,27 @@ export function crearEstudioMAM(contenedor, alCambiar = () => {}) {
         }
 
         sketch.mouseReleased = () => {
+            dibujando = false
+        }
+
+        sketch.touchStarted = (evento) => {
+            if (evento.target !== sketch.canvas) return
+
+            guardarEstado()
+            dibujando = true
+            dibujarForma()
+            registrarCambio()
+            return false
+        }
+
+        sketch.touchMoved = () => {
+            if (!dibujando) return
+
+            dibujarForma()
+            return false
+        }
+
+        sketch.touchEnded = () => {
             dibujando = false
         }
     })

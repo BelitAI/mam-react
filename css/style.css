@@ -88,13 +88,13 @@ header h1 {
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 32px;
 }
 
 nav a {
     color: var(--color-texto);
     text-decoration: none;
-    font-size: 12px;
+    font-size: 20px;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -102,6 +102,20 @@ nav a {
 
 nav a:hover {
     color: var(--color-acento);
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--color-superficie);
+    color: var(--color-texto);
+}
+
+footer p {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+    font-size: 26px;
+    line-height: 1.5;
 }
 
 
@@ -136,7 +150,7 @@ main>section:not(.hero)>h2 {
 
 .logo {
     display: block;
-    width: 60px;
+    width: 90px;
     height: auto;
 }
 
@@ -144,7 +158,8 @@ main>section:not(.hero)>h2 {
 #lienzo-estudio canvas {
     display: block;
     max-width: 100%;
-    height: auto;
+    height: auto !important;
+    touch-action: none;
 }
 
 /* Controles del Estudio creativo */
@@ -195,4 +210,14 @@ main>section:not(.hero)>h2 {
     border: 1px solid var(--color-acento);
     background: transparent;
     cursor: pointer;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#root>main {
+    flex: 1;
 }

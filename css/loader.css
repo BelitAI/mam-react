@@ -1,7 +1,7 @@
 .loader {
     display: block;
     --color-1: #fff;
-    --size: 2px;
+    --size: 1px;
 
     width: calc(calc(100 * var(--size)) - calc(24 * var(--size)));
     height: calc(50 * var(--size));
@@ -54,10 +54,13 @@
 }
 
 #cargando {
-    padding-top: 100px;
-
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 24px;
 }
 
 #cargando p {
-    margin-top: 60px;
+    margin-top: 16px;
+    text-align: center;
 }
