@@ -64,13 +64,7 @@ No se comparten entre dispositivos.
 
 ### Estudio creativo
 
-Pulsa Añadir círculo o Añadir cuadrado para colocar figuras
-en posiciones aleatorias.
-
-Cambiar colores elige un color para las próximas figuras.
-Las anteriores conservan su color. Limpiar borra la composición.
-
-La composición no se guarda y se pierde al recargar la página.
+Elige círculo o cuadrado con el botón Forma, selecciona un color y dibuja sobre el lienzo blanco pulsando y arrastrando el ratón. Deshacer recupera hasta diez acciones, incluidos los trazos y la limpieza. Limpiar pide confirmación. Descargar composición guarda la obra como PNG. La composición se pierde al recargar la página.
 
 ## Organización del proyecto
 

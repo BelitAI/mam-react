@@ -30,6 +30,7 @@ He convertido la galería de «Mi colección» en un componente React. Leo los f
 
 He convertido el contenido y los cuatro botones originales de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo. React inicia p5.js al montar el componente y retira el lienzo al desmontarlo. He probado los controles originales y añadido un quinto botón para descargar la composición como PNG. Comprobé que el archivo descargado contiene las figuras creadas. Todavía no se guarda en una galería personal.
 Después mejoré el diseño de los cinco botones con los colores de MAM. Se distribuyen en varias filas cuando falta espacio y muestran un contorno visible al recibir el foco con el teclado.
+He añadido el dibujo arrastrando el ratón sobre un lienzo blanco, con selección de círculo o cuadrado y de color. El cursor muestra un pincel cuya punta cambia al color elegido. Antes de cada trazo o limpieza guardo el estado del lienzo para poder deshacer hasta diez acciones. Limpiar pide confirmación y Deshacer permite recuperar la obra borrada mientras la página siga abierta. He probado los trazos, el cambio de color, la cancelación de la limpieza y la recuperación de la obra.
 
 ### Documentación
 
