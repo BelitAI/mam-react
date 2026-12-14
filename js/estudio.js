@@ -54,7 +54,7 @@ export function crearEstudioMAM(contenedor, alCambiar = () => { }) {
             lienzo.elt.style.cursor = crearCursorPincel('#000000')
         }
 
-        sketch.mousePressed = (evento) => {
+        function iniciarTrazo(evento) {
             if (evento.target !== sketch.canvas) return
             guardarEstado()
             dibujando = true
@@ -63,37 +63,22 @@ export function crearEstudioMAM(contenedor, alCambiar = () => { }) {
             return false
         }
 
-        sketch.mouseDragged = () => {
+        function continuarTrazo() {
             if (!dibujando) return
-
             dibujarForma()
             return false
         }
 
-        sketch.mouseReleased = () => {
+        function terminarTrazo() {
             dibujando = false
         }
 
-        sketch.touchStarted = (evento) => {
-            if (evento.target !== sketch.canvas) return
-
-            guardarEstado()
-            dibujando = true
-            dibujarForma()
-            registrarCambio()
-            return false
-        }
-
-        sketch.touchMoved = () => {
-            if (!dibujando) return
-
-            dibujarForma()
-            return false
-        }
-
-        sketch.touchEnded = () => {
-            dibujando = false
-        }
+        sketch.mousePressed = iniciarTrazo
+        sketch.mouseDragged = continuarTrazo
+        sketch.mouseReleased = terminarTrazo
+        sketch.touchStarted = iniciarTrazo
+        sketch.touchMoved = continuarTrazo
+        sketch.touchEnded = terminarTrazo
     })
 
     // Guarda el lienzo antes de una acción para poder deshacerla.

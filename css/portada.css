@@ -87,7 +87,7 @@
 /* Ancho y proporción inicial del contenedor de la obra */
 .obra-portada {
     width: 100%;
-    aspect-ratio: 1 / 1;
+    height: 320px;
 }
 
 /* Tamaño del marco que muestra la obra de Art Blocks */
@@ -120,10 +120,4 @@
         grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
         align-items: center;
     }
-}
-
-/* Fija la altura de la obra y sustituye la proporción anterior */
-.obra-portada {
-    height: 320px;
-    aspect-ratio: auto;
 }
