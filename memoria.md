@@ -29,9 +29,12 @@ He convertido la galería de «Mi colección» en un componente React. Leo los f
 
 ### Estudio creativo
 
-He convertido el contenido y los cuatro botones originales de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo. React inicia p5.js al montar el componente y retira el lienzo al desmontarlo. He probado los controles originales y añadido un quinto botón para descargar la composición como PNG. Comprobé que el archivo descargado contiene las figuras creadas. Todavía no se guarda en una galería personal.
+He convertido el contenido y los cuatro botones originales de estudio.html en el componente EstudioCreativo, conservando los textos y el lienzo. React inicia p5.js al montar el componente y retira el lienzo al desmontarlo. He probado los controles originales y añadido un quinto botón para descargar la composición como PNG. Comprobé que el archivo descargado contiene las figuras creadas.
 Después mejoré el diseño de los cinco botones con los colores de MAM. Se distribuyen en varias filas cuando falta espacio y muestran un contorno visible al recibir el foco con el teclado.
+
 He añadido el dibujo arrastrando el ratón sobre un lienzo blanco, con selección de círculo o cuadrado y de color. El cursor muestra un pincel cuya punta cambia al color elegido. Antes de cada trazo o limpieza guardo el estado del lienzo para poder deshacer hasta diez acciones. Limpiar pide confirmación y Deshacer permite recuperar la obra borrada mientras la página siga abierta. He probado los trazos, el cambio de color, la cancelación de la limpieza y la recuperación de la obra.
+
+He añadido Rehacer para recuperar trazos deshechos. También he creado un formulario para guardar cada composición con un título y el nombre del artista. Si falta alguno de los campos, aparece un mensaje junto a él. Las creaciones se guardan en localStorage y se muestran en Mi colección; he comprobado que permanecen al recargar la página. Además, aparece un aviso al intentar salir del estudio con cambios sin guardar ni descargar.
 
 ### Documentación
 
@@ -54,7 +57,7 @@ He reunido las cuatro vistas en una sola entrada (`index.html`). `App` usa HashR
 | `/#/mi-coleccion` | Mi colección | Favoritos de localStorage |
 | `/#/estudio` | Estudio creativo | Lienzo de p5.js y herramienta seleccionada |
 
-El estado de búsqueda y paginación vive en `Explorar`; los favoritos visibles, en `MiColeccion`; y la forma seleccionada, en `EstudioCreativo`. He comprobado las cuatro rutas en el navegador y que Vite compila la entrada única.
+El estado de búsqueda y paginación vive en `Explorar`, y los campos y sugerencias del buscador, en `Filtros`. `MiColeccion` mantiene las obras favoritas y las creaciones que muestra. `TarjetaObra` controla si cada obra aparece como favorita. En `EstudioCreativo` viven la forma seleccionada, los campos del formulario, los mensajes y el aviso de cambios sin guardar. Las obras favoritas y las creaciones se conservan en `localStorage` del navegador.
 
 ### Configuración de la API
 
@@ -64,9 +67,13 @@ He trasladado la URL de la API de Art Blocks a `VITE_ARTBLOCKS_API_URL`. El arch
 
 He configurado ESLint para revisar el código de React y JavaScript. Corregí los avisos de los efectos de las sugerencias de búsqueda y comprobé que `npm run lint` y `npm run build` terminan sin errores.
 
+### Despliegue público
+
+He publicado MAM en GitHub Pages: https://belitai.github.io/mam-react/. He configurado Vite y GitHub Actions para comprobar el código, compilar la aplicación y publicar los archivos generados. También he configurado la URL de la API como variable del repositorio.
+
 ## Próximos pasos
 
-- Preparar el despliegue público.
+- Comprobar la aplicación publicada y seguir mejorando la adaptación a móvil.
 
 ## Ideas futuras
 

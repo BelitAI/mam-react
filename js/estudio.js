@@ -11,12 +11,21 @@ function crearCursorPincel(color) {
 }
 
 // React llama a esta función cuando ya existe el contenedor del lienzo.
-export function crearEstudioMAM(contenedor) {
+export function crearEstudioMAM(contenedor, alCambiar = () => {}) {
     let colorForma
     let herramienta = 'circulo'
     let dibujando = false
     let lienzo
     const historial = []
+    const historialRehacer = []
+    let revision = 0
+    let siguienteRevision = 0
+    let revisionDescargada = 0
+
+    function registrarCambio() {
+        revision = ++siguienteRevision
+        alCambiar(revision !== revisionDescargada)
+    }
 
     const p = new window.p5((sketch) => {
         function dentroDelLienzo() {
@@ -50,6 +59,7 @@ export function crearEstudioMAM(contenedor) {
             guardarEstado()
             dibujando = true
             dibujarForma()
+            registrarCambio()
             return false
         }
 
@@ -67,8 +77,9 @@ export function crearEstudioMAM(contenedor) {
 
     // Guarda el lienzo antes de una acción para poder deshacerla.
     function guardarEstado() {
-        historial.push(p.get())
+        historial.push({ imagen: p.get(), revision })
         if (historial.length > 10) historial.shift()
+        historialRehacer.length = 0
     }
 
     return {
@@ -84,18 +95,45 @@ export function crearEstudioMAM(contenedor) {
         limpiar() {
             guardarEstado()
             p.background(255)
+            registrarCambio()
         },
 
         deshacer() {
             const anterior = historial.pop()
             if (!anterior) return
 
+            historialRehacer.push({ imagen: p.get(), revision })
             p.background(255)
-            p.image(anterior, 0, 0)
+            p.image(anterior.imagen, 0, 0)
+            revision = anterior.revision
+            alCambiar(revision !== revisionDescargada)
+        },
+
+        rehacer() {
+            const siguiente = historialRehacer.pop()
+            if (!siguiente) return
+
+            historial.push({ imagen: p.get(), revision })
+            if (historial.length > 10) historial.shift()
+            p.background(255)
+            p.image(siguiente.imagen, 0, 0)
+            revision = siguiente.revision
+            alCambiar(revision !== revisionDescargada)
         },
 
         descargar() {
             p.saveCanvas('mam-composicion', 'png')
+            revisionDescargada = revision
+            alCambiar(false)
+        },
+
+        obtenerImagen() {
+            return lienzo.elt.toDataURL('image/png')
+        },
+
+        marcarGuardada() {
+            revisionDescargada = revision
+            alCambiar(false)
         },
 
         destruir() {

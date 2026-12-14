@@ -2,6 +2,10 @@
 
 Adaptación a React de mi proyecto individual de JavaScript del bootcamp Full Stack con IA.
 
+## Aplicación publicada
+
+Puedes visitar MAM en: https://belitai.github.io/mam-react/
+
 ## Descripción
 
 MAM es un museo de arte generativo donde se pueden explorar obras
@@ -66,7 +70,9 @@ No se comparten entre dispositivos.
 
 ### Estudio creativo
 
-Elige círculo o cuadrado con el botón Forma, selecciona un color y dibuja sobre el lienzo blanco pulsando y arrastrando el ratón. Deshacer recupera hasta diez acciones, incluidos los trazos y la limpieza. Limpiar pide confirmación. Descargar composición guarda la obra como PNG. La composición se pierde al recargar la página.
+Elige una forma y un color, y dibuja sobre el lienzo. Puedes deshacer y rehacer trazos, limpiar el lienzo o descargar la composición como PNG.
+
+Para guardar una obra, escribe su título y el nombre del artista en el formulario y pulsa «Guardar obra». Aparecerá en Mi colección y permanecerá guardada en ese navegador. Si sales con cambios sin guardar ni descargar, aparece un aviso.
 
 ## Organización del proyecto
 

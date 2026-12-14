@@ -1,6 +1,30 @@
 import { Obra } from "../clases/Obra.js";
 import { Coleccion } from "../clases/Coleccion.js";
 
+const CLAVE_CREACIONES = 'creacionesMAM';
+
+export function obtenerCreaciones() {
+    return JSON.parse(localStorage.getItem(CLAVE_CREACIONES) || '[]');
+}
+
+export function guardarCreacion(imagen, titulo, artista) {
+    const creaciones = obtenerCreaciones();
+    const creacion = {
+        id: crypto.randomUUID(),
+        imagen,
+        titulo,
+        artista,
+        fecha: new Date().toISOString()
+    };
+    localStorage.setItem(CLAVE_CREACIONES, JSON.stringify([creacion, ...creaciones]));
+}
+
+export function eliminarCreacion(id) {
+    const creaciones = obtenerCreaciones().filter(creacion => creacion.id !== id);
+    localStorage.setItem(CLAVE_CREACIONES, JSON.stringify(creaciones));
+    return creaciones;
+}
+
 //Recupero los datos guardados y reconstruyo los objetos Obra.
 export function getFavoritesFromLocalStorage() {
     const favoritosGuardados = localStorage.getItem("favoritosMAM") || "[]";

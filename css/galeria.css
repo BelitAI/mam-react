@@ -39,10 +39,30 @@
 
 /* Organiza las tarjetas en una columna y deja espacio entre ellas */
 
-#galeria {
+#galeria,
+.galeria-creaciones {
     display: grid;
     grid-template-columns: 1fr;
     gap: 24px;
+}
+
+/* Los dibujos son apaisados: conserva su proporción sin huecos cuadrados. */
+.galeria-creaciones .tarjeta-obra > img {
+    aspect-ratio: auto;
+}
+
+.boton-eliminar-creacion {
+    padding: 8px 12px;
+    border: 1px solid var(--color-acento);
+    background: transparent;
+    color: var(--color-acento);
+    font: inherit;
+    cursor: pointer;
+}
+
+.boton-eliminar-creacion:hover {
+    background: var(--color-acento);
+    color: var(--color-fondo);
 }
 
 /* Ancho de cada tarjeta y línea de separación inferior */
@@ -111,7 +131,8 @@
         width: 220px;
     }
 
-    #galeria {
+    #galeria,
+    .galeria-creaciones {
         grid-template-columns: repeat(3, 1fr);
     }
 }
