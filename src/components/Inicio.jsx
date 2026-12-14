@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import ArteGenerativo from './ArteGenerativo.jsx'
 import ObraPortada from './ObraPortada.jsx'
 
@@ -29,9 +30,9 @@ export default function Inicio() {
                     Se transforma.
                 </p>
 
-                <a href="explorar.html" className="hero-boton">
+                <Link to="/explorar" className="hero-boton">
                     EXPLORAR EL MUSEO
-                </a>
+                </Link>
             </div>
         </section>
     )

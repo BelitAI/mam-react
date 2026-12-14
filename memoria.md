@@ -41,9 +41,24 @@ He actualizado el README para explicar que esta versión adapta el MAM original 
 
 He configurado Vite para incluir inicio, Explorar, Mi colección y Estudio creativo en la compilación. También he importado el logotipo y los corazones desde los componentes para que Vite encuentre sus imágenes al generar la versión final. La animación de la portada se carga como módulo por el mismo motivo. Ejecuté `npm run build` y comprobé con `npx vite preview` que las cuatro páginas funcionan, se ven las imágenes y puedo buscar, usar favoritos y dibujar.
 
+### Navegación con React Router
+
+He reunido las cuatro vistas en una sola entrada (`index.html`). `App` usa HashRouter para cambiar de vista sin recargar la página. Elegí rutas con `#` para que también funcionen en un alojamiento estático. `Disposicion` mantiene la cabecera y el pie, mientras `Outlet` muestra la vista elegida. Los enlaces del menú y de la portada usan `Link`. Eliminé los tres HTML y los tres archivos de entrada que ya no se utilizaban.
+
+Árbol de componentes: `App → Disposicion → Cabecera + Outlet + PiePagina`. En `Outlet` aparece `Inicio`, `Explorar`, `MiColeccion` o `EstudioCreativo`. `Explorar` contiene `Filtros` y `Galeria`; `Galeria` muestra las `TarjetaObra`.
+
+| URL | Vista | Datos que utiliza |
+| --- | --- | --- |
+| `/#/` | Inicio | Animación de p5.js y obra de portada |
+| `/#/explorar` | Explorar | Obras de la API de Art Blocks |
+| `/#/mi-coleccion` | Mi colección | Favoritos de localStorage |
+| `/#/estudio` | Estudio creativo | Lienzo de p5.js y herramienta seleccionada |
+
+El estado de búsqueda y paginación vive en `Explorar`; los favoritos visibles, en `MiColeccion`; y la forma seleccionada, en `EstudioCreativo`. He comprobado las cuatro rutas en el navegador y que Vite compila la entrada única.
+
 ## Próximos pasos
 
-- Revisar juntas la navegación y las funciones de las cuatro páginas.
+- Preparar el despliegue público y revisar la configuración y el lint.
 
 ## Ideas futuras
 
