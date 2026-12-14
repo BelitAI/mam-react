@@ -32,6 +32,35 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.formulario-guardar {
+    display: grid;
+    gap: 10px;
+    max-width: 420px;
+    margin: 24px 0;
+}
+
+.formulario-guardar input {
+    padding: 12px;
+    color: var(--color-texto);
+    background: var(--color-fondo);
+    border: 1px solid var(--color-gris);
+    font: inherit;
+}
+
+.formulario-guardar button {
+    padding: 12px;
+    color: var(--color-acento);
+    background: var(--color-fondo);
+    border: 1px solid var(--color-acento);
+    font: inherit;
+    cursor: pointer;
+}
+
+.formulario-guardar .error-campo {
+    margin: 0;
+    color: #ff9a9a;
+}
+
 html {
     scroll-padding-top: 180px;
 }

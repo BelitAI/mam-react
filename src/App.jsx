@@ -1,4 +1,4 @@
-import { HashRouter, Outlet, Route, Routes } from 'react-router'
+import { createHashRouter, Outlet, RouterProvider } from 'react-router'
 import Cabecera from './components/Cabecera.jsx'
 import Inicio from './components/Inicio.jsx'
 import Explorar from './components/Explorar.jsx'
@@ -16,18 +16,20 @@ function Disposicion() {
     )
 }
 
+const router = createHashRouter([
+    {
+        path: '/',
+        element: <Disposicion />,
+        children: [
+            { index: true, element: <main><Inicio /></main> },
+            { path: 'explorar', element: <Explorar /> },
+            { path: 'mi-coleccion', element: <MiColeccion /> },
+            { path: 'estudio', element: <EstudioCreativo /> },
+            { path: '*', element: <main><section><h2>Página no encontrada</h2></section></main> },
+        ],
+    },
+])
+
 export default function App() {
-    return (
-        <HashRouter>
-            <Routes>
-                <Route path="/" element={<Disposicion />}>
-                    <Route index element={<main><Inicio /></main>} />
-                    <Route path="explorar" element={<Explorar />} />
-                    <Route path="mi-coleccion" element={<MiColeccion />} />
-                    <Route path="estudio" element={<EstudioCreativo />} />
-                    <Route path="*" element={<main><section><h2>Página no encontrada</h2></section></main>} />
-                </Route>
-            </Routes>
-        </HashRouter>
-    )
+    return <RouterProvider router={router} />
 }
