@@ -20,6 +20,7 @@ para crear composiciones sencillas con círculos, cuadrados y colores.
 - API GraphQL de Art Blocks: consulta de obras.
 - localStorage: favoritos guardados en el navegador.
 - Git y GitHub: control de versiones.
+- React Router: navegación entre las cuatro vistas sin recargar la página.
 
 ## Qué se puede hacer
 
@@ -68,8 +69,10 @@ Elige círculo o cuadrado con el botón Forma, selecciona un color y dibuja sobr
 
 ## Organización del proyecto
 
-- `index.html`, `explorar.html`, `favorites.html` y `estudio.html`: páginas de entrada.
-- `src/`: puntos de entrada y componentes de React para las cuatro páginas.
+- `index.html`: única página de entrada.
+- `src/main.jsx`: monta la aplicación React.
+- `src/App.jsx`: define las rutas y el diseño común con cabecera y pie.
+- `src/components/`: componentes de las cuatro vistas.
 - `css/`: estilos conservados del MAM original.
 - `js/`: consulta a la API, favoritos en localStorage y código de p5.js.
 - `clases/`: clases `Obra` y `Coleccion` utilizadas por la API y los favoritos.

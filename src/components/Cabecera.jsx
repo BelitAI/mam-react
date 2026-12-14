@@ -1,20 +1,21 @@
+import { Link } from 'react-router'
 import logoMAM from '../../assets/img/logo_favicon.png'
 export default function Cabecera() {
     return (
         <>
-            <a href="./index.html">
+            <Link to="/">
                 <img
                     className="logo"
                     src={logoMAM}
                     alt="MAM — Museo de Arte Mutable"
                 />
-            </a>
+            </Link>
 
             <nav>
-                <a href="./index.html#inicio">Inicio</a>
-                <a href="./explorar.html">Explorar</a>
-                <a href="./favorites.html">Mi colección</a>
-                <a href="./estudio.html">Estudio creativo</a>
+                <Link to="/">Inicio</Link>
+                <Link to="/explorar">Explorar</Link>
+                <Link to="/mi-coleccion">Mi colección</Link>
+                <Link to="/estudio">Estudio creativo</Link>
             </nav>
         </>
     )
