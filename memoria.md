@@ -60,9 +60,13 @@ El estado de búsqueda y paginación vive en `Explorar`; los favoritos visibles,
 
 He trasladado la URL de la API de Art Blocks a `VITE_ARTBLOCKS_API_URL`. El archivo `.env.example` muestra la configuración necesaria y `.env` queda fuera de Git. Las consultas de obras y sugerencias usan ahora la misma URL desde `js/api.js`. Comprobé que `npm run build` termina y que, tras reiniciar Vite, las obras y la búsqueda funcionan en Explorar.
 
+### Comprobación de calidad
+
+He configurado ESLint para revisar el código de React y JavaScript. Corregí los avisos de los efectos de las sugerencias de búsqueda y comprobé que `npm run lint` y `npm run build` terminan sin errores.
+
 ## Próximos pasos
 
-- Preparar el despliegue público y revisar la configuración y el lint.
+- Preparar el despliegue público.
 
 ## Ideas futuras
 
