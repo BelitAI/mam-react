@@ -64,9 +64,13 @@ He trasladado la URL de la API de Art Blocks a `VITE_ARTBLOCKS_API_URL`. El arch
 
 He configurado ESLint para revisar el código de React y JavaScript. Corregí los avisos de los efectos de las sugerencias de búsqueda y comprobé que `npm run lint` y `npm run build` terminan sin errores.
 
+### Despliegue público
+
+He publicado MAM en GitHub Pages: https://belitai.github.io/mam-react/. He configurado Vite y GitHub Actions para comprobar el código, compilar la aplicación y publicar los archivos generados. También he configurado la URL de la API como variable del repositorio.
+
 ## Próximos pasos
 
-- Preparar el despliegue público.
+- Comprobar la aplicación publicada y seguir mejorando la adaptación a móvil.
 
 ## Ideas futuras
 

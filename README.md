@@ -2,6 +2,10 @@
 
 Adaptación a React de mi proyecto individual de JavaScript del bootcamp Full Stack con IA.
 
+## Aplicación publicada
+
+Puedes visitar MAM en: https://belitai.github.io/mam-react/
+
 ## Descripción
 
 MAM es un museo de arte generativo donde se pueden explorar obras
