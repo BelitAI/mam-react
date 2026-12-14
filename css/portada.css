@@ -1,7 +1,7 @@
 /* Espacio y distribución de la sección de portada */
 
 .hero {
-    min-height: 85vh;
+    min-height: 0vh;
     display: flex;
     align-items: center;
     padding: 48px 24px;
@@ -103,7 +103,7 @@
 @media (min-width: 768px) {
     /* Aumenta el espacio interior de la portada */
     .hero {
-        padding: 80px 5%;
+        padding: 32px 5%;
     }
 
     /* Limita el ancho del contenido */
