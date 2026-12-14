@@ -56,6 +56,10 @@ He reunido las cuatro vistas en una sola entrada (`index.html`). `App` usa HashR
 
 El estado de búsqueda y paginación vive en `Explorar`; los favoritos visibles, en `MiColeccion`; y la forma seleccionada, en `EstudioCreativo`. He comprobado las cuatro rutas en el navegador y que Vite compila la entrada única.
 
+### Configuración de la API
+
+He trasladado la URL de la API de Art Blocks a `VITE_ARTBLOCKS_API_URL`. El archivo `.env.example` muestra la configuración necesaria y `.env` queda fuera de Git. Las consultas de obras y sugerencias usan ahora la misma URL desde `js/api.js`. Comprobé que `npm run build` termina y que, tras reiniciar Vite, las obras y la búsqueda funcionan en Explorar.
+
 ## Próximos pasos
 
 - Preparar el despliegue público y revisar la configuración y el lint.

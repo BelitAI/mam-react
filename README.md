@@ -40,8 +40,9 @@ Si la consulta falla, se muestra un mensaje de error.
 
 1. Clona o descarga el repositorio y abre su carpeta.
 2. Instala las dependencias con `npm install`.
-3. Inicia el servidor de desarrollo con `npm run dev`.
-4. Abre en el navegador la dirección que aparece en la terminal.
+3. Copia la configuración de ejemplo con `cp .env.example .env`.
+4. Inicia el servidor de desarrollo con `npm run dev`.
+5. Abre en el navegador la dirección que aparece en la terminal.
 
 Se necesita Node.js y conexión a internet para consultar Art Blocks, cargar las imágenes y utilizar p5.js.
 
@@ -94,9 +95,6 @@ Elige círculo o cuadrado con el botón Forma, selecciona un color y dibuja sobr
 
 ## Referencias y ayuda
 
-He tomado como referencia el proyecto Pokémon trabajado en clase
-para organizar la consulta de datos, la paginación y los favoritos.
+La primera versión de MAM se inspiró en el proyecto Pokémon trabajado en clase para organizar la API, la paginación y los favoritos. Para adaptarlo a React he consultado la documentación de React, React Router y Vite. He conservado p5.js para la portada y el estudio creativo.
 
-Para la portada he recuperado técnicas de mis trabajos anteriores
-con p5.js. También he utilizado ayuda de IA para resolver dudas,
-adaptar la consulta GraphQL y revisar partes del código.
+También he utilizado ayuda de IA para resolver dudas y revisar código. He comprobado los cambios ejecutando la aplicación, probando sus funciones en el navegador y compilándola con Vite. Las fuentes concretas están recogidas en `memoria.md`.
