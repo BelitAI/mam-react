@@ -9,10 +9,7 @@ export default function Filtros({ alBuscar }) {
 
     // Espera un momento antes de consultar la API mientras se escribe.
     useEffect(() => {
-        if (!artista.trim()) {
-            setSugerenciasArtistas([])
-            return
-        }
+        if (!artista.trim()) return
 
         let ignorar = false
 
@@ -35,10 +32,7 @@ export default function Filtros({ alBuscar }) {
     }, [artista])
 
     useEffect(() => {
-        if (!coleccion.trim()) {
-            setSugerenciasObras([])
-            return
-        }
+        if (!coleccion.trim()) return
 
         let ignorar = false
 
@@ -60,6 +54,16 @@ export default function Filtros({ alBuscar }) {
         }
     }, [coleccion, artista])
 
+    function cambiarArtista(event) {
+        setArtista(event.target.value)
+        setSugerenciasArtistas([])
+    }
+
+    function cambiarColeccion(event) {
+        setColeccion(event.target.value)
+        setSugerenciasObras([])
+    }
+
     function enviarFormulario(event) {
         event.preventDefault()
 
@@ -76,7 +80,7 @@ export default function Filtros({ alBuscar }) {
                 name="artista"
                 placeholder="Nombre del artista"
                 value={artista}
-                onChange={event => setArtista(event.target.value)}
+                onChange={cambiarArtista}
                 list="lista-artistas"
             />
             <datalist id="lista-artistas">
@@ -92,7 +96,7 @@ export default function Filtros({ alBuscar }) {
                 name="coleccion"
                 placeholder="Título de la obra"
                 value={coleccion}
-                onChange={event => setColeccion(event.target.value)}
+                onChange={cambiarColeccion}
                 list="lista-obras"
             />
             <datalist id="lista-obras">
