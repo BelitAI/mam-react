@@ -21,6 +21,7 @@ He adaptado la página de inicio del MAM original a componentes funcionales de R
 ### Página Explorar
 
 He reutilizado la cabecera y el pie de página de React en Explorar. El componente Explorar obtiene las obras mediante la API original y controla la búsqueda, la carga y la paginación con useState y useEffect. Filtros recoge los criterios de búsqueda, Galeria muestra las obras mediante componentes TarjetaObra, y los favoritos siguen utilizando el localStorage del proyecto original. He comprobado en el navegador la carga de obras, la búsqueda, la paginación y el botón de favoritos.
+He añadido sugerencias de artistas y obras mientras se escribe. Cuando hay un artista indicado, las sugerencias de obras se limitan a sus proyectos. He comprobado esta búsqueda en el navegador y he desactivado las sugerencias del historial de Chrome en el formulario.
 
 ### Mi colección
 
@@ -45,7 +46,6 @@ He actualizado el README para explicar que esta versión adapta el MAM original 
 - Guardar composiciones en una galería personal y permitir publicar las elegidas en el museo, junto a las obras consultadas mediante la API.
 - Crear cuentas de usuario para identificar a los autores y conservar sus obras.
 - Ampliar el Estudio creativo con herramientas de arte generativo: controles visuales más completos, creación mediante programación con p5.js y opciones de creación asistida por IA.
-- Mostrar sugerencias de artistas al escribir las primeras letras y estudiar la búsqueda por título de obra.
 - Mejorar el diseño de los botones de paginación y del pie de página.
 - Añadir un modo claro y oscuro y un control para aumentar el tamaño del texto.
 - Crear un chatbot de ayuda para orientar a quienes visiten el museo.

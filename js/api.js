@@ -150,3 +150,43 @@ export async function obtenerObras(limit = 12, offset = 0, artista = "", colecci
             : null
     };
 }
+
+// Sugiere artistas u obras que empiezan por el texto escrito.
+export async function obtenerSugerencias(texto, tipo, artista = "") {
+    if (!texto.trim()) return [];
+
+    const campo = tipo === "artista" ? "artist_name" : "name";
+    const prefijo = JSON.stringify(`${texto.trim()}%`);
+    const condicionArtista = tipo === "obra" && artista.trim()
+        ? `artist_name: {_ilike: ${JSON.stringify(`%${artista.trim()}%`)}}`
+        : "";
+
+    const consulta = `{
+        projects_metadata(
+            where: {
+                chain_id: {_eq: 1}
+                is_artblocks: {_eq: true}
+                ${campo}: {_ilike: ${prefijo}}
+                ${condicionArtista}
+            }
+            distinct_on: [${campo}]
+            order_by: [{${campo}: asc}]
+            limit: 8
+        ) {
+            ${campo}
+        }
+    }`;
+
+    const respuesta = await fetch("https://data.artblocks.io/v1/graphql", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: consulta })
+    });
+
+    if (!respuesta.ok) throw new Error("No se pudieron cargar las sugerencias");
+
+    const resultado = await respuesta.json();
+    if (resultado.errors) throw new Error(resultado.errors[0].message);
+
+    return resultado.data.projects_metadata.map(proyecto => proyecto[campo]);
+}
