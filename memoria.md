@@ -120,10 +120,6 @@ He configurado ESLint para revisar el código de React y JavaScript. Corregí lo
 
 He publicado MAM en GitHub Pages: https://belitai.github.io/mam-react/. He configurado Vite y GitHub Actions para comprobar el código, compilar la aplicación y publicar los archivos generados. También he configurado la URL de la API como variable del repositorio.
 
-## Próximos pasos
-
-- Comprobar la aplicación publicada y seguir mejorando la adaptación a móvil.
-
 ## Ideas futuras
 
 - Guardar composiciones en una galería personal y permitir publicar las elegidas en el museo, junto a las obras consultadas mediante la API.
