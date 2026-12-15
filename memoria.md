@@ -2,11 +2,40 @@
 
 ## Objetivo
 
-Adaptar mi proyecto original MAM — Museo de Arte Mutable, realizado con HTML, CSS y JavaScript, a React. Conservaré su contenido, diseño y obras mientras cambio poco a poco la forma de organizar y ejecutar el código.
+El objetivo ha sido adaptar mi proyecto original MAM — Museo de Arte Mutable, realizado con HTML, CSS y JavaScript, a React, conservando su identidad visual y sus funcionalidades principales.
+
+## Diseño visual
+
+He mantenido la identidad visual del proyecto original, con una estética oscura que da protagonismo a las obras. La interfaz utiliza fondos negros y gris oscuro, texto claro y amarillo como color de acento en botones, enlaces y otros elementos interactivos. También se utiliza magenta para destacar algunos elementos, como el contorno de foco de los botones del estudio.
+
+La paleta principal está definida mediante variables en CSS:
+
+- Negro `#000000`: fondo principal.
+- Gris oscuro `#1A1A1A`: superficies como la cabecera y el pie de página.
+- Blanco `#F5F5F5`: texto principal.
+- Amarillo `#E8FF00`: color de acento para botones y enlaces.
+- Magenta `#FF007F`: color de acento complementario.
+- Gris `#909090`: texto secundario y bordes.
+
+Para la tipografía he utilizado Arial, con Helvetica y otras fuentes sin serifas como alternativas. El diseño se adapta a pantallas de distintos tamaños: por ejemplo, los controles del estudio se distribuyen en varias filas cuando no hay suficiente espacio.
+
+## Diseño visual
+
+He mantenido la identidad visual del proyecto original, con una estética oscura que da protagonismo a las obras. La interfaz utiliza fondos negros y gris oscuro, texto claro y amarillo como color de acento en botones, enlaces y otros elementos interactivos. También se utiliza magenta para destacar algunos elementos, como el contorno de foco de los botones del estudio.
+La paleta principal está definida mediante variables en CSS:
+- Negro #000000: fondo principal.
+- Gris oscuro #1A1A1A: superficies como la cabecera y el pie de página.
+- Blanco #F5F5F5: texto principal.
+- Amarillo #E8FF00: color de acento para botones y enlaces.
+- Magenta #FF007F: color de acento complementario.
+- Gris #909090: texto secundario y bordes.
+Para la tipografía he utilizado Arial, con Helvetica y otras fuentes sin serifas como alternativas. El diseño se adapta a pantallas de distintos tamaños: por ejemplo, los controles del estudio se distribuyen en varias filas cuando no hay suficiente espacio.
 
 ## Punto de partida
 
 He creado una copia del proyecto original para trabajar sobre ella sin modificarlo. La copia incluye las páginas, estilos, imágenes y scripts de MAM.
+
+El principal reto fue adaptar la estructura y la lógica del proyecto anterior a componentes de React, manteniendo algunas herramientas existentes, como p5.js para el estudio creativo.
 
 ## Cambios realizados
 
@@ -36,6 +65,8 @@ He añadido el dibujo arrastrando el ratón sobre un lienzo blanco, con selecci�
 
 He añadido Rehacer para recuperar trazos deshechos. También he creado un formulario para guardar cada composición con un título y el nombre del artista. Si falta alguno de los campos, aparece un mensaje junto a él. Las creaciones se guardan en localStorage y se muestran en Mi colección; he comprobado que permanecen al recargar la página. Además, aparece un aviso al intentar salir del estudio con cambios sin guardar ni descargar.
 
+Las obras favoritas y las creaciones se guardan en el navegador. Por eso, la colección no se comparte automáticamente entre dispositivos ni entre la versión local y la página publicada.
+
 ### Documentación
 
 He actualizado el README para explicar que esta versión adapta el MAM original a React. He sustituido las instrucciones de Live Server por `npm install` y `npm run dev`, y he actualizado las tecnologías y la organización de archivos. Mantengo las instrucciones de uso de las cuatro páginas.
@@ -47,6 +78,8 @@ He configurado Vite para incluir inicio, Explorar, Mi colección y Estudio creat
 ### Navegación con React Router
 
 He reunido las cuatro vistas en una sola entrada (`index.html`). `App` usa HashRouter para cambiar de vista sin recargar la página. Elegí rutas con `#` para que también funcionen en un alojamiento estático. `Disposicion` mantiene la cabecera y el pie, mientras `Outlet` muestra la vista elegida. Los enlaces del menú y de la portada usan `Link`. Eliminé los tres HTML y los tres archivos de entrada que ya no se utilizaban.
+
+También he añadido una página de «Página no encontrada» para las rutas que no existen.
 
 Árbol de componentes: `App → Disposicion → Cabecera + Outlet + PiePagina`. En `Outlet` aparece `Inicio`, `Explorar`, `MiColeccion` o `EstudioCreativo`. `Explorar` contiene `Filtros` y `Galeria`; `Galeria` muestra las `TarjetaObra`.
 
@@ -70,7 +103,7 @@ graph TD
 | --- | --- | --- |
 | `/#/` | Inicio | Animación de p5.js y obra de portada |
 | `/#/explorar` | Explorar | Obras de la API de Art Blocks |
-| `/#/mi-coleccion` | Mi colección | Favoritos de localStorage |
+| `/#/mi-coleccion` | Mi colección | Favoritos y creaciones de localStorage |
 | `/#/estudio` | Estudio creativo | Lienzo de p5.js y herramienta seleccionada |
 
 El estado de búsqueda y paginación vive en `Explorar`, y los campos y sugerencias del buscador, en `Filtros`. `MiColeccion` mantiene las obras favoritas y las creaciones que muestra. `TarjetaObra` controla si cada obra aparece como favorita. En `EstudioCreativo` viven la forma seleccionada, los campos del formulario, los mensajes y el aviso de cambios sin guardar. Las obras favoritas y las creaciones se conservan en `localStorage` del navegador.
@@ -96,7 +129,7 @@ He publicado MAM en GitHub Pages: https://belitai.github.io/mam-react/. He confi
 - Guardar composiciones en una galería personal y permitir publicar las elegidas en el museo, junto a las obras consultadas mediante la API.
 - Crear cuentas de usuario para identificar a los autores y conservar sus obras.
 - Ampliar el Estudio creativo con herramientas de arte generativo: controles visuales más completos, creación mediante programación con p5.js y opciones de creación asistida por IA.
-- Mejorar el diseño de los botones de paginación y del pie de página.
+- Seguir revisando la paginación y el pie de página en distintos tamaños de pantalla.
 - Añadir un modo claro y oscuro y un control para aumentar el tamaño del texto.
 - Crear un chatbot de ayuda para orientar a quienes visiten el museo.
 
